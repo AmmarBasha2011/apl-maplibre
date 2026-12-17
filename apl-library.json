@@ -1,0 +1,20 @@
+{
+  "name": "maplibre",
+  "package": "maplibre",
+  "version": "1.0.0",
+  "title": "مكتبة maplibre للغة APL",
+  "description": "مكتبة maplibre للغة APL. كلمات عربية للغة APL تلف حزمة maplibre.",
+  "entry": "maplibre_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "maplibre"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "maplibre"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-maplibre"
+}
